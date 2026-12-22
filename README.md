@@ -1,5 +1,7 @@
 # Data Structures (DS)
 
+[![.NET 8](https://img.shields.io/badge/C%23-.NET%208-purple.svg)]() [![Coursework](https://img.shields.io/badge/Coursework-IUST%20DS-informational.svg)]()
+
 Course assignments for **Data Structures** (Fall 2021, Iran University of Science and Technology, Instructor: Dr. Sauleh Eetemadi).
 
 Course page: https://www.sauleh.ir/ds00/
@@ -31,3 +33,8 @@ Course page: https://www.sauleh.ir/ds00/
 ```bash
 dotnet test Data-Structures.sln
 ```
+
+## License & Contact
+
+- **License:** See repository `LICENSE` file (if present); otherwise all rights reserved for educational/portfolio viewing.
+- **Author:** [Alireza Sepehri](https://github.com/AlirezasDev) · [LinkedIn](https://www.linkedin.com/in/alsep/) · [alsep.ir](https://alsep.ir)
