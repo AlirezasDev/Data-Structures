@@ -1,0 +1,15 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+TestResults/
+
+# Large graded test data archives (downloaded from course page)
+TestData/
+
+# Editors / OS
+.vscode/
+.DS_Store
+Thumbs.db
